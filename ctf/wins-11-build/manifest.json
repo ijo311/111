@@ -1,0 +1,25 @@
+{
+  "short_name": "Wins 11",
+  "name": "Windows 11 Desktop",
+  "icons": [
+    {
+      "src": "start.png",
+      "sizes": "16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "start.png",
+      "type": "image/png",
+      "sizes": "16x16"
+    },
+    {
+      "src": "start.png",
+      "type": "image/png",
+      "sizes": "16x16"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#FFFFFF",
+  "background_color": "#ffffff"
+}

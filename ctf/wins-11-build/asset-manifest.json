@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.afb2dbb0.css",
+    "main.js": "/static/js/main.4d6967c9.js",
+    "static/media/sky.gif": "/static/media/sky.5fb956575bd51c41088e.gif",
+    "static/media/profile.png": "/static/media/profile.47b3396d19b834e97d05.png",
+    "static/media/main-background.webp": "/static/media/main-background.ad0cbacef455aee125da.webp",
+    "static/media/vscode.png": "/static/media/vscode.a61dc62c499ed3aeefdc.png",
+    "static/media/powerLoading.gif": "/static/media/powerLoading.ee7c54f549b878724aa8.gif",
+    "static/media/lockscreen-background.webp": "/static/media/lockscreen-background.9056250ba1f202ea4bce.webp",
+    "static/media/netword-pc.png": "/static/media/netword-pc.ace5a0a7c380bf722755.png",
+    "static/media/eadge.png": "/static/media/eadge.f5bc698ec682e7ee96b7.png",
+    "static/media/pictures-folder.png": "/static/media/pictures-folder.ca30156e0657914bd3ea.png",
+    "static/media/download-folder.png": "/static/media/download-folder.2e80371c632db1b217a1.png",
+    "static/media/music-folder.png": "/static/media/music-folder.81c76476c7d8ccf2e057.png",
+    "static/media/video-folder.png": "/static/media/video-folder.539080fba419adc17d04.png",
+    "static/media/docs-folder.png": "/static/media/docs-folder.3fc10b16e7a2b6a3eeda.png",
+    "static/media/desktop-folder-icon.png": "/static/media/desktop-folder-icon.97dc764e7fb00f7cc6b0.png",
+    "static/media/settings.png": "/static/media/settings.aa92d0a4a9b49049c1e9.png",
+    "static/media/filled-folder.png": "/static/media/filled-folder.bae58340276db5ef779a.png",
+    "static/media/accessibility.png": "/static/media/accessibility.6aa70f3a34b9c3804dc2.png",
+    "static/media/battery-charging.svg": "/static/media/battery-charging.55053eceaf6b59028d8bfcc66f63d2a8.svg",
+    "static/media/battey-full.svg": "/static/media/battey-full.d06a3c85beadbf5b83f2b5cee7316553.svg",
+    "static/media/battery-empty.svg": "/static/media/battery-empty.2f5b31b01d1181e82bfa48da71d9e573.svg",
+    "index.html": "/index.html",
+    "main.afb2dbb0.css.map": "/static/css/main.afb2dbb0.css.map",
+    "main.4d6967c9.js.map": "/static/js/main.4d6967c9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.afb2dbb0.css",
+    "static/js/main.4d6967c9.js"
+  ]
+}
